@@ -2,7 +2,7 @@ import numpy as np
 import librosa
 import tensorflow as tf
 
-commands = ["cat","dog","eight","nine","off","on"]
+commands = ["bird","marvin","cat","forward","house","wow"]
 
 model = tf.keras.models.load_model("voice_command_model.h5")
 
