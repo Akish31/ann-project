@@ -9,7 +9,7 @@ import tensorflow as tf
 
 DATASET_PATH = "dataset"
 
-commands = ["cat","dog","eight","nine","off","on"]
+commands = ["cat","bird","forward","marvin","house","wow"]
 
 X = []
 y = []
